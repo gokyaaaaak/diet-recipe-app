@@ -1,15 +1,15 @@
 // State Management (initialData is loaded from initialData.js)
 function getRecipes() {
-    const stored = localStorage.getItem('diet_recipes_v5');
+    const stored = localStorage.getItem('diet_recipes_v7');
     if (!stored) {
-        localStorage.setItem('diet_recipes_v5', JSON.stringify(initialData));
+        localStorage.setItem('diet_recipes_v7', JSON.stringify(initialData));
         return initialData;
     }
     return JSON.parse(stored);
 }
 
 function saveRecipes(recipes) {
-    localStorage.setItem('diet_recipes_v5', JSON.stringify(recipes));
+    localStorage.setItem('diet_recipes_v7', JSON.stringify(recipes));
 }
 
 function getRecipe(id) {
@@ -24,7 +24,7 @@ function deleteRecipe(id) {
 }
 
 function resetData() {
-    localStorage.setItem('diet_recipes_v5', JSON.stringify(initialData));
+    localStorage.setItem('diet_recipes_v7', JSON.stringify(initialData));
     window.location.reload();
 }
 
@@ -78,7 +78,7 @@ function router() {
             const dataStr = decodeURIComponent(atob(hash.split('=')[1]));
             const sharedData = JSON.parse(dataStr);
             if (Array.isArray(sharedData)) {
-                localStorage.setItem('diet_recipes_v5', JSON.stringify(sharedData));
+                localStorage.setItem('diet_recipes_v7', JSON.stringify(sharedData));
                 alert('공유받은 식단 데이터를 성공적으로 불러왔습니다!');
             }
         } catch (e) {

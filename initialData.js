@@ -10,7 +10,7 @@ const initialData = [
         "fat": 8,
         "rating": 5,
         "mealTime": "점심",
-        "image": "/Users/jiyeonsong/.gemini/antigravity/brain/995e98f5-c131-4780-89c1-89c28a06e2eb/tofu_pasta_1778141917768.png"
+        "image": "./images/tofu_pasta_1778141917768.png"
     },
     {
         "id": "737106",
@@ -23,7 +23,7 @@ const initialData = [
         "fat": 6,
         "rating": 5,
         "mealTime": "저녁",
-        "image": "/Users/jiyeonsong/.gemini/antigravity/brain/995e98f5-c131-4780-89c1-89c28a06e2eb/tofu_gratin_1778141936030.png"
+        "image": "./images/tofu_gratin_1778141936030.png"
     },
     {
         "id": "846712",
@@ -36,7 +36,7 @@ const initialData = [
         "fat": 6,
         "rating": 5,
         "mealTime": "아침",
-        "image": "/Users/jiyeonsong/.gemini/antigravity/brain/995e98f5-c131-4780-89c1-89c28a06e2eb/tofu_egg_scramble_1778144267424.png"
+        "image": "./images/tofu_egg_scramble_1778144267424.png"
     },
     {
         "id": "700847",
@@ -49,7 +49,7 @@ const initialData = [
         "fat": 9,
         "rating": 5,
         "mealTime": "아침",
-        "image": "/Users/jiyeonsong/.gemini/antigravity/brain/995e98f5-c131-4780-89c1-89c28a06e2eb/tuna_porridge_1778141954091.png"
+        "image": "./images/tuna_porridge_1778141954091.png"
     },
     {
         "id": "529237",
@@ -62,7 +62,7 @@ const initialData = [
         "fat": 10,
         "rating": 5,
         "mealTime": "점심",
-        "image": "/Users/jiyeonsong/.gemini/antigravity/brain/995e98f5-c131-4780-89c1-89c28a06e2eb/tuna_lettuce_wrap_1778144281494.png"
+        "image": "./images/tuna_lettuce_wrap_1778144281494.png"
     },
     {
         "id": "291189",
@@ -75,7 +75,7 @@ const initialData = [
         "fat": 6,
         "rating": 5,
         "mealTime": "저녁",
-        "image": "/Users/jiyeonsong/.gemini/antigravity/brain/995e98f5-c131-4780-89c1-89c28a06e2eb/tuna_tofu_pancake_1778144296453.png"
+        "image": "./images/tuna_tofu_pancake_1778144296453.png"
     },
     {
         "id": "668224",
@@ -88,7 +88,7 @@ const initialData = [
         "fat": 7,
         "rating": 5,
         "mealTime": "점심",
-        "image": "/Users/jiyeonsong/.gemini/antigravity/brain/995e98f5-c131-4780-89c1-89c28a06e2eb/cabbage_pizza_1778141968394.png"
+        "image": "./images/cabbage_pizza_1778141968394.png"
     },
     {
         "id": "119131",
@@ -101,7 +101,7 @@ const initialData = [
         "fat": 6,
         "rating": 5,
         "mealTime": "저녁",
-        "image": "/Users/jiyeonsong/.gemini/antigravity/brain/995e98f5-c131-4780-89c1-89c28a06e2eb/cabbage_chicken_wrap_1778144312400.png"
+        "image": "./images/cabbage_chicken_wrap_1778144312400.png"
     },
     {
         "id": "165109",
@@ -114,7 +114,7 @@ const initialData = [
         "fat": 4,
         "rating": 5,
         "mealTime": "아침",
-        "image": "/Users/jiyeonsong/.gemini/antigravity/brain/995e98f5-c131-4780-89c1-89c28a06e2eb/cabbage_salad_1778141990984.png"
+        "image": "./images/cabbage_salad_1778141990984.png"
     },
     {
         "id": "127654",
@@ -127,7 +127,7 @@ const initialData = [
         "fat": 10,
         "rating": 5,
         "mealTime": "점심",
-        "image": "/Users/jiyeonsong/.gemini/antigravity/brain/995e98f5-c131-4780-89c1-89c28a06e2eb/egg_in_hell_1778143514962.png"
+        "image": "./images/egg_in_hell_1778143514962.png"
     },
     {
         "id": "641732",
@@ -140,7 +140,7 @@ const initialData = [
         "fat": 5,
         "rating": 5,
         "mealTime": "아침",
-        "image": "https://loremflickr.com/600/400/spinach,frittata?lock=1"
+        "image": "./images/spinach_frittata_1778164872888.png"
     },
     {
         "id": "783581",
@@ -153,7 +153,7 @@ const initialData = [
         "fat": 5,
         "rating": 5,
         "mealTime": "저녁",
-        "image": "https://loremflickr.com/600/400/tomato,egg?lock=2"
+        "image": "./images/tomato_egg_stirfry_1778164889827.png"
     },
     {
         "id": "384674",
@@ -179,7 +179,7 @@ const initialData = [
         "fat": 8,
         "rating": 5,
         "mealTime": "아침",
-        "image": "/Users/jiyeonsong/.gemini/antigravity/brain/995e98f5-c131-4780-89c1-89c28a06e2eb/oatmeal_pancake_1778143531655.png"
+        "image": "./images/oatmeal_pancake_1778143531655.png"
     },
     {
         "id": "529247",
@@ -192,7 +192,7 @@ const initialData = [
         "fat": 10,
         "rating": 5,
         "mealTime": "점심",
-        "image": "https://loremflickr.com/600/400/risotto?lock=4"
+        "image": "./images/oatmeal_risotto_1778164904102.png"
     },
     {
         "id": "537888",
@@ -205,7 +205,7 @@ const initialData = [
         "fat": 12,
         "rating": 5,
         "mealTime": "점심",
-        "image": "https://loremflickr.com/600/400/salmon,poke?lock=5"
+        "image": "./images/raw_salmon_poke_1778164919493.png"
     },
     {
         "id": "784352",
@@ -218,7 +218,7 @@ const initialData = [
         "fat": 10,
         "rating": 5,
         "mealTime": "저녁",
-        "image": "/Users/jiyeonsong/.gemini/antigravity/brain/995e98f5-c131-4780-89c1-89c28a06e2eb/salmon_steak_1778143547198.png"
+        "image": "./images/salmon_steak_1778143547198.png"
     },
     {
         "id": "214750",
@@ -231,7 +231,7 @@ const initialData = [
         "fat": 7,
         "rating": 5,
         "mealTime": "아침",
-        "image": "https://loremflickr.com/600/400/salmon,salad?lock=6"
+        "image": "./images/smoked_salmon_salad_1778164935253.png"
     },
     {
         "id": "785075",
@@ -244,7 +244,7 @@ const initialData = [
         "fat": 7,
         "rating": 5,
         "mealTime": "저녁",
-        "image": "https://loremflickr.com/600/400/pumpkin,egg?lock=7"
+        "image": "./images/sweet_pumpkin_egg_slut_1778164952113.png"
     },
     {
         "id": "448608",
@@ -257,7 +257,7 @@ const initialData = [
         "fat": 13,
         "rating": 5,
         "mealTime": "점심",
-        "image": "https://loremflickr.com/600/400/duck,meat?lock=8"
+        "image": "./images/steamed_duck_pumpkin_1778164968073.png"
     },
     {
         "id": "560332",
@@ -270,7 +270,7 @@ const initialData = [
         "fat": 5,
         "rating": 5,
         "mealTime": "아침",
-        "image": "/Users/jiyeonsong/.gemini/antigravity/brain/995e98f5-c131-4780-89c1-89c28a06e2eb/pumpkin_soup_1778143562066.png"
+        "image": "./images/pumpkin_soup_1778143562066.png"
     },
     {
         "id": "274893",
@@ -283,7 +283,7 @@ const initialData = [
         "fat": 12,
         "rating": 5,
         "mealTime": "점심",
-        "image": "/Users/jiyeonsong/.gemini/antigravity/brain/995e98f5-c131-4780-89c1-89c28a06e2eb/avocado_bibimbap_1778143578611.png"
+        "image": "./images/avocado_bibimbap_1778143578611.png"
     },
     {
         "id": "992199",
@@ -296,7 +296,7 @@ const initialData = [
         "fat": 7,
         "rating": 5,
         "mealTime": "아침",
-        "image": "https://loremflickr.com/600/400/avocado,smoothie?lock=9"
+        "image": "./images/avocado_banana_smoothie_1778164983903.png"
     },
     {
         "id": "603834",
@@ -309,7 +309,7 @@ const initialData = [
         "fat": 8,
         "rating": 5,
         "mealTime": "저녁",
-        "image": "https://loremflickr.com/600/400/avocado,egg?lock=10"
+        "image": "./images/baked_avocado_egg_1778164998752.png"
     },
     {
         "id": "756729",
@@ -322,7 +322,7 @@ const initialData = [
         "fat": 10,
         "rating": 5,
         "mealTime": "점심",
-        "image": "https://loremflickr.com/600/400/springroll,chicken?lock=11"
+        "image": "./images/chicken_spring_rolls_1778165013044.png"
     },
     {
         "id": "762835",
@@ -335,7 +335,7 @@ const initialData = [
         "fat": 6,
         "rating": 5,
         "mealTime": "저녁",
-        "image": "/Users/jiyeonsong/.gemini/antigravity/brain/995e98f5-c131-4780-89c1-89c28a06e2eb/chicken_salad_1778143594841.png"
+        "image": "./images/chicken_salad_1778143594841.png"
     },
     {
         "id": "587476",
@@ -348,7 +348,7 @@ const initialData = [
         "fat": 8,
         "rating": 5,
         "mealTime": "아침",
-        "image": "https://loremflickr.com/600/400/porridge,chicken?lock=13"
+        "image": "./images/chicken_brown_rice_porridge_1778165027957.png"
     },
     {
         "id": "573410",
@@ -361,7 +361,7 @@ const initialData = [
         "fat": 4,
         "rating": 5,
         "mealTime": "저녁",
-        "image": "https://loremflickr.com/600/400/caprese,salad?lock=14"
+        "image": "./images/tomato_caprese_1778165044075.png"
     },
     {
         "id": "481712",
@@ -374,7 +374,7 @@ const initialData = [
         "fat": 3,
         "rating": 5,
         "mealTime": "아침",
-        "image": "/Users/jiyeonsong/.gemini/antigravity/brain/995e98f5-c131-4780-89c1-89c28a06e2eb/tomato_salad_1778143608429.png"
+        "image": "./images/tomato_salad_1778143608429.png"
     },
     {
         "id": "251944",
@@ -387,6 +387,6 @@ const initialData = [
         "fat": 11,
         "rating": 5,
         "mealTime": "점심",
-        "image": "https://loremflickr.com/600/400/pork,tomato?lock=15"
+        "image": "./images/tomato_spicy_pork_1778165058404.png"
     }
 ];
